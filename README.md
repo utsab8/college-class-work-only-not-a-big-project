@@ -193,8 +193,11 @@ Tested and compatible with:
 
 This work is submitted as original academic work. All code has been written following the assignment requirements and constraints.
 
-## Author
-Created as part of HTML and CSS Fundamentals Lab Assignment.
+## Student Details
+- **Name:** Utsab Acharya
+- **Roll Number:** 2410412031
+- **Program:** Bachelor of Science in Computer Science
+- **Semester:** 4th Semester
 
 ## Date
 January 2024

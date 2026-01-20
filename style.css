@@ -1,11 +1,11 @@
-/* Universal Selector: Resets default margin and padding for all elements */
+/* Universal Selector */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-/* Element Selector: Styles all level-one headings */
+/* Element Selector - h1 */
 h1 {
     color: #2c3e50;
     text-align: center;
@@ -13,21 +13,21 @@ h1 {
     margin-bottom: 10px;
 }
 
-/* Element Selector: Styles all paragraph elements */
+/* Element Selector - p */
 p {
     font-size: 1.1em;
     line-height: 1.6;
     margin-bottom: 10px;
 }
 
-/* Group Selector: Applies common styles to level-two and level-three headings */
+/* Group Selector - h2 and h3 */
 h2, h3 {
     color: #34495e;
     margin-bottom: 15px;
     font-weight: 600;
 }
 
-/* Class Selector: Reusable class for styling all sections */
+/* Class Selector */
 .section-box {
     border: 2px solid #3498db;
     padding: 20px;
@@ -38,14 +38,14 @@ h2, h3 {
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
 }
 
-/* ID Selector: Distinct styling for student name */
+/* ID Selector */
 #student-name {
     color: #e74c3c;
     font-weight: bold;
     font-size: 1.2em;
 }
 
-/* Descendant Selector: Styles list items inside course-list */
+/* Descendant Selector */
 .course-list li {
     color: #27ae60;
     font-weight: 500;
@@ -53,7 +53,7 @@ h2, h3 {
     padding-left: 5px;
 }
 
-/* Descendant Selector: Styles list items inside hobbies-list */
+/* Descendant Selector */
 .hobbies-list li {
     color: #8e44ad;
     font-style: italic;
@@ -61,7 +61,7 @@ h2, h3 {
     padding-left: 5px;
 }
 
-/* Element Selector: Styles the header element */
+/* Element Selector - header */
 header {
     background-color: #ecf0f1;
     padding: 30px;
@@ -69,14 +69,14 @@ header {
     border-bottom: 3px solid #3498db;
 }
 
-/* Element Selector: Styles the main element */
+/* Element Selector - main */
 main {
     padding: 20px;
     background-color: #ffffff;
     min-height: 60vh;
 }
 
-/* Element Selector: Styles the footer element */
+/* Element Selector - footer */
 footer {
     background-color: #2c3e50;
     color: #ecf0f1;
@@ -85,27 +85,24 @@ footer {
     margin-top: 30px;
 }
 
-/* Element Selector: Styles paragraph elements inside footer */
 footer p {
     color: #ecf0f1;
     font-size: 0.9em;
     margin-bottom: 5px;
 }
 
-/* Element Selector: Styles the body element */
+/* Element Selector - body */
 body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     background-color: #ecf0f1;
     color: #2c3e50;
 }
 
-/* Element Selector: Styles ordered and unordered lists */
 ol, ul {
     margin-left: 30px;
     margin-top: 10px;
 }
 
-/* Element Selector: Styles strong elements */
 strong {
     color: #2c3e50;
     font-weight: 700;
